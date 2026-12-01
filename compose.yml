@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/xlair-dev/xlair.dev:latest@sha256:6ec110b75a742e2d1fce89c062d217036a0b353b0a65742eda8b1c32e611aa25
+    image: ghcr.io/xlair-dev/xlair.dev:latest@sha256:434302ecddff9e9e865f088a401d390750bd6e2ee2db754bfa03d644a05a2228
     container_name: xlair-dev
     ports:
       - "${HOST_PORT:-3000}:3000"
